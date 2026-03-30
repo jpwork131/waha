@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: waha-api
+    env: docker
+    plan: free
+    region: oregon
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: WHATSAPP_API_PORT
+        value: 3000
+      - key: WAHA_API_KEY
+        value: your_secret_key
