@@ -9,4 +9,4 @@ services:
       - key: WHATSAPP_API_PORT
         value: 3000
       - key: WAHA_API_KEY
-        value: your_secret_key
+        value: WAHASEC_9xL2pQ8mRk4vTz1!
